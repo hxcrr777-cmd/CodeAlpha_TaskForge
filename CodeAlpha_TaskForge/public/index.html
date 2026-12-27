@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TaskForge</title><link rel="stylesheet" href="style.css">
+<header><h1>TaskForge</h1><div id="account"></div></header>
+<main><input id="project" placeholder="New project name"><button onclick="send('/projects',{name:$('#project').value}).then(()=>$('#project').value='')">Create project</button><button onclick="load()">Refresh</button><div id="board"></div></main>
+<script src="common.js"></script><script src="app.js"></script>
