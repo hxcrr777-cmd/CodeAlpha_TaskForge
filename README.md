@@ -1,4 +1,4 @@
-App Link = https://taskforge-c7aa1o.v2.appdeploy.ai/
+App Link => https://taskforge-c7aa1o.v2.appdeploy.ai/
 # TaskForge
 
 A collaborative project management tool, similar to Trello.
